@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		
+		//Aquí se agrega cada subproyecto, separado por comas
+
+		{
+			"name": "Prototipo 6: Olympo",
+			"path": "src/pro/Olympo"
+		}
+
+	
+
+	],
+	"settings": {
+		"editor.wordWrap": "on"
+	}
+}

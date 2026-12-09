@@ -1,0 +1,9 @@
+build/
+*.o
+*.a
+*.out
+MiJuego
+bin/
+resources/
+.vscode/
+
